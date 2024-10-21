@@ -1,0 +1,1 @@
+You can mix and match between the two different bar styles and they will still be aligned.
