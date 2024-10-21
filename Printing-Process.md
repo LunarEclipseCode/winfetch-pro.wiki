@@ -11,8 +11,6 @@ If your configuration includes only `config_left` and `config_bottom`, and the o
 #### Why the 8-Line Restriction?
 The restriction exists to prevent terminal scrolling in environments with small terminal height. If the `config_bottom` section has too many lines, the terminal scrolls. As a result, moving the cursor up by a relative number of lines will not return it to the top of the logo. Here is an example of what the output looks if the restriction is lifted.
 
-** Add Image here **
-
 ### 2. **Using both `config_left` and `config_right`**
 
 When both `config_left` and `config_right` are used, and the bottom section has less than 9 lines, the printing occurs in the following manner:
