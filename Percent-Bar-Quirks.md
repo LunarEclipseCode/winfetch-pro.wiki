@@ -1,1 +1,3 @@
-You can mix and match between the two different bar styles and they will still be aligned.
+Since the bar alignment process uses regex to detect patterns rather than specific function names, any future functions that utilize `get_level_info` will be automatically aligned as well. 
+
+Since the `altbar` is essentially a colorbar, it appears completely white in stripansi mode. Therefore, all altbars will automatically be converted to regular text bars when stripansi mode is enabled.
