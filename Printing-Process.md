@@ -21,4 +21,4 @@ When both `config_left` and `config_right` are used, and the bottom section has 
 > **Note:** The left and right columns cannot be printed live because to align them correctly, finding the longest line in the left column is required. That is not possible without gathering all the information for left column first.
 
 ### 3. Bottom section contains more than 8 lines
-all the information is collected and aligned first, and then everything is printed at once. This method helps prevent terminal scrolling issues on smaller heights. Although the total processing time remains the same, printing everything at once may give the perception of slower performance, as users need to wait until all information is gathered.
+All the information is collected and aligned first, and then everything is printed at once. This method helps prevent terminal scrolling issues on smaller heights. Although the total processing time remains the same, printing everything at once may give the perception of slower performance, as users need to wait until all information is gathered.
