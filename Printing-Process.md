@@ -13,7 +13,7 @@ The restriction exists to prevent terminal scrolling in environments with small 
 
 ** Add Image here **
 
-### 2. **Using Both `config_left` and `config_right`**
+### 2. **Using both `config_left` and `config_right`**
 
 When both `config_left` and `config_right` are used, and the bottom section has less than 9 lines, the printing occurs in the following manner:
 
